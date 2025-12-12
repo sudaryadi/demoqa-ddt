@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>positive-negative case</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>b6a8383c-376a-4d3c-82cf-d2a04bcaccdb</testSuiteGuid>
+   <testCaseLink>
+      <guid>5ea1eadd-77a4-4bb7-93e2-3bcc37645e0c</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/tc_01-submit student registration form</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>5bd07b9f-9177-47fe-8a0c-e3168fbb3f66</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/students data/students registration data</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>5bd07b9f-9177-47fe-8a0c-e3168fbb3f66</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>firstName</value>
+         <variableId>91a3384d-6ef2-4e87-b56c-cdfebf197de9</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>5bd07b9f-9177-47fe-8a0c-e3168fbb3f66</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>lastName</value>
+         <variableId>2da96c8b-9d50-43e9-8c51-bd4a90d13dc7</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>5bd07b9f-9177-47fe-8a0c-e3168fbb3f66</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>email</value>
+         <variableId>1b5c9d37-2117-45e8-98d5-f864cbcb51d5</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>5bd07b9f-9177-47fe-8a0c-e3168fbb3f66</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>mobile</value>
+         <variableId>a07b4b11-e36e-4c95-b9fc-45ddb70a46bf</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>5bd07b9f-9177-47fe-8a0c-e3168fbb3f66</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>picture</value>
+         <variableId>fb3fb5bf-7ab5-4811-a0bc-aadbc8a2aa92</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

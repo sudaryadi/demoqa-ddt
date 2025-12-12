@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>tc_01-submit student registration form</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c7afaa27-d4bb-4e07-9b5f-79e5af112169</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>91a3384d-6ef2-4e87-b56c-cdfebf197de9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2da96c8b-9d50-43e9-8c51-bd4a90d13dc7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1b5c9d37-2117-45e8-98d5-f864cbcb51d5</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a07b4b11-e36e-4c95-b9fc-45ddb70a46bf</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fb3fb5bf-7ab5-4811-a0bc-aadbc8a2aa92</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>findTestData('students data/students registration data').getValue(1, 1)</defaultValue>
+      <description></description>
+      <id>91a3384d-6ef2-4e87-b56c-cdfebf197de9</id>
+      <masked>false</masked>
+      <name>firstName</name>
+   </variable>
+   <variable>
+      <defaultValue>findTestData('students data/students registration data').getValue(2, 1)</defaultValue>
+      <description></description>
+      <id>2da96c8b-9d50-43e9-8c51-bd4a90d13dc7</id>
+      <masked>false</masked>
+      <name>lastName</name>
+   </variable>
+   <variable>
+      <defaultValue>findTestData('students data/students registration data').getValue(3, 1)</defaultValue>
+      <description></description>
+      <id>1b5c9d37-2117-45e8-98d5-f864cbcb51d5</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>findTestData('students data/students registration data').getValue(4, 1)</defaultValue>
+      <description></description>
+      <id>a07b4b11-e36e-4c95-b9fc-45ddb70a46bf</id>
+      <masked>false</masked>
+      <name>mobile</name>
+   </variable>
+   <variable>
+      <defaultValue>findTestData('students data/students registration data').getValue(9, 1)</defaultValue>
+      <description></description>
+      <id>fb3fb5bf-7ab5-4811-a0bc-aadbc8a2aa92</id>
+      <masked>false</masked>
+      <name>picture</name>
+   </variable>
+</TestCaseEntity>
